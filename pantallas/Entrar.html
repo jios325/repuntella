@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-MX" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar · Repuntella (demo)</title>
+<meta name="description" content="Demo navegable de Repuntella con datos de muestra inventados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&amp;family=Atkinson+Hyperlegible+Mono:wght@200..800&amp;display=swap">
+<link rel="stylesheet" href="../assets/repuntella.css">
+<link rel="stylesheet" href="../assets/demo.css">
+<script>try{if(localStorage.getItem('repuntella-demo-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script src="../assets/demo.js" defer></script>
+</head>
+<body class="demo-screen">
+<nav class="demo-bar" aria-label="Demo">
+<a class="demo-home" href="../index.html"><svg class="rp-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Todas las pantallas</span></a>
+<span class="demo-where"><span class="demo-page">Acceso</span><b>Entrar</b></span>
+<span class="demo-tools">
+<span class="demo-step" aria-hidden="true"></span>
+<a class="demo-step" href="EntrarColaborador.html" title="Entrar con código y PIN"><span>Siguiente</span><svg class="rp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+<button type="button" class="demo-theme" data-demo-theme aria-pressed="false"><svg class="rp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><span>Oscuro</span></button>
+</span>
+</nav>
+<div class="demo-stage">
+<div class="rp scr"><div style="min-height:900px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))"><div style="display:grid;place-items:center;padding:48px 24px"><form style="width:min(400px,100%);display:grid;gap:20px"><a class="brand" href="#" style="font-size:22px;font-weight:750;letter-spacing:-.02em;text-decoration:none">Repuntella</a><h1>Entra a tu cuenta</h1><div class="rp-alert rp-alert--destructive" role="status" data-if="failed" hidden><svg class="rp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><div><b>No pudimos iniciar tu sesión.</b>Revisa tu correo y tu contraseña, o pide un enlace.</div></div><div class="rp-field"><label class="rp-label" for="f16">Correo</label><input id="f16" class="rp-control" type="email" value="marina@jacaranda.example" placeholder="" autocomplete="username"></div><div class="rp-field"><label class="rp-label" for="f17">Contraseña</label><span style="position:relative;display:block"><input id="f17" class="rp-control" type="password" value="ejemplo-no-real" autocomplete="current-password" style="padding-right:52px"><button type="button" class="ibtn" aria-label="Mostrar contraseña" data-action="toggle" style="position:absolute;right:2px;top:0"><svg class="rp-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></button></span></div><a class="lk" href="#" style="justify-self:start;min-height:32px;display:inline-flex;align-items:center">Olvidé mi contraseña</a><div style="display:grid;gap:10px"><button type="button" class="rp-btn rp-btn--primary" data-action="fail">Entrar</button><button type="button" class="rp-btn rp-btn--outline"><svg class="rp-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Recibir un enlace por correo</button></div><p class="cap" style="border-top:1px solid var(--border);padding-top:16px">¿Trabajas en una sede y tienes código COL? <a class="lk" href="EntrarColaborador.html">Entra con tu código</a></p></form></div><div style="background:var(--muted);display:grid;place-items:center;padding:48px"><div style="display:grid;gap:28px;max-width:380px"><svg class="rp-mods" width="180" viewBox="0 0 72 60" aria-hidden="true"><rect class="c" x="0" y="48" width="10" height="10" rx="1"/><rect class="b" x="12" y="48" width="10" height="10" rx="1"/><rect class="b" x="12" y="36" width="10" height="10" rx="1"/><rect class="b" x="24" y="48" width="10" height="10" rx="1"/><rect class="c" x="24" y="36" width="10" height="10" rx="1"/><rect class="c" x="36" y="48" width="10" height="10" rx="1"/><rect class="b" x="36" y="36" width="10" height="10" rx="1"/><rect class="b" x="36" y="24" width="10" height="10" rx="1"/><rect class="b" x="48" y="48" width="10" height="10" rx="1"/><rect class="b" x="48" y="36" width="10" height="10" rx="1"/><rect class="a" x="48" y="24" width="10" height="10" rx="1"/><rect class="a" x="48" y="12" width="10" height="10" rx="1"/><rect class="b" x="60" y="48" width="10" height="10" rx="1"/><rect class="c" x="60" y="36" width="10" height="10" rx="1"/><rect class="b" x="60" y="24" width="10" height="10" rx="1"/><rect class="a" x="60" y="12" width="10" height="10" rx="1"/><rect class="a" x="60" y="0" width="10" height="10" rx="1"/></svg><p class="d3" style="text-wrap:balance">Cada persona del equipo con su código. Cada escaneo, a la vista.</p></div></div></div></div>
+</div>
+<script>
+(() => {
+  const form = document.querySelector('form');
+  form.addEventListener('submit', (e) => e.preventDefault());
+  const pw = document.getElementById('f17');
+  const eye = document.querySelector('[data-action="toggle"]');
+  eye.addEventListener('click', () => {
+    const show = pw.type === 'password';
+    pw.type = show ? 'text' : 'password';
+    eye.setAttribute('aria-label', show ? 'Ocultar contraseña' : 'Mostrar contraseña');
+  });
+  document.querySelector('[data-action="fail"]').addEventListener('click', () => {
+    document.querySelector('[data-if="failed"]').hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
